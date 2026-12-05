@@ -110,3 +110,19 @@ Luz de teto à noite, baixa e chapada: esconde definição, então a leitura é 
 - Se a cintura (94 cm em 16/11) não cair até 30/11: tirar ~150 kcal de carboidrato nos dias sem refeed (~1850 kcal; mínimo 1800). Quinta segue ~2400.
 - Exames marcados para 23/11. Peptídeos (KPV, AHK-Cu, ipamorelina) iniciados em 16/11: a ipamorelina pode reter líquido, então a cintura e as fotos valem mais que a balança nas próximas semanas.
 - Nova meta realista para 31/12: visual de nov/2022 (~88 kg, ~14%). Visual da foto de maio (83–85 kg) fica para janeiro/fevereiro.
+
+### Medidas 05/12 (vs 16/11)
+
+| Medida | 16/11 | 05/12 | Δ |
+|---|---|---|---|
+| Peso (jejum) | 93,0 | 92,4 | −0,6 |
+| Cintura (umbigo) | 94 | 93 | −1 |
+| Cintura abaixo do umbigo | 97 | 97 | 0 |
+| Tórax | 113 | 107 | −6 (provável diferença de medição/pump) |
+| Quadril | 104 | 93 | −11 (impossível em 3 semanas: medido em outro ponto) |
+| Braço D / E | 43 / 42 | 43 / 41 | 0 / −1 |
+| Coxa D / E | 65 / 66 | 64 / 66 | −1 / 0 |
+
+- Ritmo ~0,2 kg/semana e cintura −1 cm em ~3 semanas: abaixo do esperado. Regra do platô acionada (cintura não caiu de forma clara até 30/11).
+- **Ajuste 05/12:** −~150 kcal só de carboidrato nos dias sem refeed (~1850 kcal; proteína mantida ~215 g): arroz do almoço 100 → 60 g; batata do jantar 120 → 60 g; banana do pré-treino sai. Quinta segue ~2400. Passos 10–12 mil.
+- Padronizar medidas: manhã, jejum, relaxado, fita na horizontal; tórax na linha dos mamilos após expiração normal; quadril no ponto mais largo dos glúteos, pés juntos; medir 2× e usar a média.
