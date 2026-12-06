@@ -175,9 +175,11 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | ×/sem | Proteína | Qtd | kcal | P | G |
 |---|---|---|---|---|---|
 | 2× | Salmão | 120g | ~250 | 24 | 16 |
-| 2× | Sardinha (escorrida) | 120g | ~230 | 29 | 12 |
 | 2× | Patinho | 130g | ~260 | 43 | 9 |
-| 1× | Moela | 150g | ~225 | 45 | 4 |
+| 2× | Merluza ou polaca (assada) | 150g cozida | ~140 | 31 | 2 |
+| 1× | Camarão | 150g cozido | ~150 | 36 | 2 |
+
+> 06/12: moela e sardinha saíram (usuário não gostou do sabor). Com peixe gordo só 2×/semana, ômega-3 1 g EPA+DHA nos dias sem salmão. Dieta ajustada em 05/12 para ~1850 kcal (arroz 60 g, batata 60 g, sem banana no pré exceto quinta).
 
 Pré-treino: atum 100g ↔ frango desfiado 100g ↔ moela 100g ↔ 4 claras + 1 ovo.
 Cuscuz 40g / pão 2 fatias ↔ aveia 40g ↔ 1 Rap10 ↔ tapioca 40g. Batata 120g (jantar) ↔ 1 Rap10 ↔ arroz 75g.
