@@ -179,7 +179,7 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | 2× | Merluza ou polaca (assada) | 150g cozida | ~140 | 31 | 2 |
 | 1× | Camarão | 150g cozido | ~150 | 36 | 2 |
 
-> 06/12: moela e sardinha saíram (usuário não gostou do sabor). Com peixe gordo só 2×/semana, ômega-3 1 g EPA+DHA nos dias sem salmão. Dieta ajustada em 05/12 para ~1850 kcal (arroz 60 g, batata 60 g, sem banana no pré exceto quinta). 06/12: no jantar dos dias normais, feijão 80 g entra no lugar da batata 60 g (calorias iguais); quinta mantém batata 250 g.
+> 06/12: moela e sardinha saíram (usuário não gostou do sabor). Com peixe gordo só 2×/semana, ômega-3 1 g EPA+DHA nos dias sem salmão. Dieta ajustada em 05/12 para ~1850 kcal (arroz 60 g, batata 60 g, sem banana no pré exceto quinta). 06/12: no jantar dos dias normais, feijão 80 g entra no lugar da batata 60 g (calorias iguais); quinta mantém batata 250 g. 06/12 (compra de dezembro): proteínas das marmitas só frango e patinho. Almoço frango 150 g (pronto) todo dia; jantar frango 150 g 4×/sem e patinho 130 g 3×/sem (carne vermelha limitada a ~400 g pronta/semana). Total 28 dias: frango ~8,8 kg cru, patinho ~2,1 kg cru. Sem peixe: ômega-3 1 g EPA+DHA todos os dias.
 
 Pré-treino: atum 100g ↔ frango desfiado 100g ↔ moela 100g ↔ 4 claras + 1 ovo.
 Cuscuz 40g / pão 2 fatias ↔ aveia 40g ↔ 1 Rap10 ↔ tapioca 40g. Batata 120g (jantar) ↔ 1 Rap10 ↔ arroz 75g.
