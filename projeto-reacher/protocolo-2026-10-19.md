@@ -52,22 +52,22 @@
 | Sex | Peito + Costas (volume menor) + ombro + panturrilha |
 
 ## SEG — COSTAS + BÍCEPS (v3.3 — 10/12)
-> Treino de costas e bíceps do reel de @omatheusritter, a pedido do usuário, depois de 4 semanas de v3.2. Strap nos exercícios 1–4.
-> Histórico: v3.2 (08/11) puxada supinada, remada T, remada cotovelos altos, remada alta, pullover, rosca inversa, martelo polia, Scott.
+> Combinação da lista do usuário (puxada na máquina, remada baixa neutra, pulldown, posterior, serrote) com o reel de @omatheusritter. Serrote com pegada **neutra** (pronada puxa mais parte alta/posterior, já coberta pelo fly invertido). Encolhimento fica só na sexta. Strap nos exercícios 1–4.
 
 **Ativação antes do exercício 1:** 2×15 pulldown braço estendido leve (1s embaixo) + 1×10 depressão de escápula pendurado na barra.
 
 | # | Exercício | Séries | Foco |
 |---|---|---|---|
-| 1 | Puxada frente, pegada aberta | aquec + aprox · 3×8-10 | largura |
-| 2 | Remada cavalinho com apoio no peito | 3×6-8 | espessura · aperta escápulas 1s |
-| 3 | Puxada unilateral no cross (polia alta) | 3×10-12/lado | dorsal · direito primeiro |
-| 4 | Remada baixa com triângulo | 3×10-12 | espessura · 2s na contração |
-| 5 | Fly invertido (peck deck invertido) | 3×12-15 | deltoide posterior |
-| 6 | Drag curl na polia | 3×10-12 | bíceps · cotovelo para trás, barra raspando no corpo |
-| 7 | Rosca Scott, barra W | 2×8-10 | descida 3s |
-| 8 | Rosca martelo na polia baixa, unilateral, cruzando o corpo | 2×10-12/lado | braquial · direito primeiro |
-| 9 | Elevação lateral no cabo | 3×30-50 | carga baixa |
+| 1 | Puxada alta na máquina, pegada aberta | aquec + aprox · 3×8-10 | largura |
+| 2 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
+| 3 | Remada unilateral serrote com halter, pegada neutra | 3×8-10/lado | dorsal · cotovelo ao quadril · direito primeiro |
+| 4 | Remada baixa, pegada neutra (triângulo) | 3×10-12 | espessura · 2s na contração |
+| 5 | Pulldown braço estendido | 2×12-15 | finalizador da dorsal |
+| 6 | Posterior de ombro (fly invertido) | 3×12-15 | deltoide posterior |
+| 7 | Drag curl na polia | 3×10-12 | bíceps |
+| 8 | Rosca Scott, barra W | 2×8-10 | descida 3s |
+| 9 | Rosca martelo na polia baixa, unilateral, cruzando o corpo | 2×10-12/lado | braquial · direito primeiro |
+| 10 | Elevação lateral no cabo | 3×30-50 | carga baixa |
 
 ## TER — PEITO + TRÍCEPS
 | # | Exercício | Séries | Foco |
@@ -138,13 +138,13 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | Grupo | Antes (v2) | v3.3 |
 |---|---|---|
 | Peito | 20 | 21 |
-| Costas | 19 | 17 (+ 6 de deltoide posterior: fly invertido e crucifixo inverso) |
+| Costas | 19 | 19 (+ 6 de deltoide posterior: fly invertido e crucifixo inverso) |
 | Deltoide lateral | 16 | 12 (9 em 30-50) |
 | Bíceps | 9 | 15 |
 | Tríceps | 10 | 16 |
 | Quadríceps / Posterior | 9 / 8 | 9 / 10 |
 | Panturrilha | 10 | 9 |
-| Total | ~124 | ~123 |
+| Total | ~124 | ~125 |
 
 ## Técnicas avançadas (v3.1) — SUSPENSAS desde 24/11 até liberação médica
 - **Rest-pause:** carga de 8–10 reps; até 1 rep da falha, 15s, repete até falhar, 15s, mais uma vez.
