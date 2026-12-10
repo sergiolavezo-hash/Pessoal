@@ -33,9 +33,11 @@
 
 ---
 
-# 🏋️ TREINO v3.2
+# 🏋️ TREINO v3.3
 
 > 19/10: costas passou para segunda (ênfase do usuário) e peito para terça. A elevação lateral 3×30-50 foi junto para a segunda, mantendo deltoide lateral em seg/qui/sex.
+>
+> 10/12 (v3.3): segunda no modelo do reel de @omatheusritter. **Técnicas avançadas e falha suspensas** desde 24/11 (hematócrito 58,1%, TGP 162) até liberação médica.
 >
 > 08/11 (v3.2): segunda com os exercícios do treino do Cbum, em séries normais.
 >
@@ -49,22 +51,22 @@
 | Qui | ⭐ Ombros + Braços (pump técnico) — refeed |
 | Sex | Peito + Costas (volume menor) + ombro + panturrilha |
 
-## SEG — COSTAS + BÍCEPS (v3.2 — 08/11)
-> Exercícios do treino de costas/bíceps atribuído ao Chris Bumstead (reel de @leonardogramkow), feitos em séries normais a pedido do usuário (tri-set é difícil de montar na academia). Strap nos exercícios 1–4.
-> Histórico: v3.1 (02/11) tinha remada T, puxada unilateral, remada unilateral, puxada aberta, remada baixa e pullover.
+## SEG — COSTAS + BÍCEPS (v3.3 — 10/12)
+> Treino de costas e bíceps do reel de @omatheusritter, a pedido do usuário, depois de 4 semanas de v3.2. Strap nos exercícios 1–4.
+> Histórico: v3.2 (08/11) puxada supinada, remada T, remada cotovelos altos, remada alta, pullover, rosca inversa, martelo polia, Scott.
 
-**Ativação antes do exercício 1:** 2×15 pulldown braço estendido leve (1s embaixo) + 1×10 depressão de escápula pendurado na barra. Não conta como série.
+**Ativação antes do exercício 1:** 2×15 pulldown braço estendido leve (1s embaixo) + 1×10 depressão de escápula pendurado na barra.
 
 | # | Exercício | Séries | Foco |
 |---|---|---|---|
-| 1 | Puxada alta supinada (barra) | aquec + aprox · 2×8 | dorsal · **1ª série 1 rest-pause, 2ª série 2 rest-pauses (20–30s)** |
-| 2 | Remada T (cavalinho) com apoio no peito | 3×6-8 | espessura · aperta escápulas 1s |
-| 3 | Remada na máquina com cotovelos altos (pegada aberta) | 3×8-10 | parte alta das costas + deltoide posterior |
-| 4 | Remada alta (high row) na máquina articulada | 3×8-10 | dorsal · unilateral se der, direito primeiro · **última série + 4–6 parciais alongadas** |
-| 5 | Pullover no cabo (corda) | 2×12-15 | finalizador · **drop set na última** |
-| 6 | Rosca inversa, barra W | 2×10-12 | braquiorradial/braquial |
-| 7 | Rosca martelo na polia baixa, unilateral, cruzando o corpo | 2×10-12/lado | braquial · cotovelo parado, 1s no topo, descida 3s · direito primeiro (08/11: substituiu a martelo com halteres) |
-| 8 | Rosca Scott, barra W | 3×8-10 | descida 3s |
+| 1 | Puxada frente, pegada aberta | aquec + aprox · 3×8-10 | largura |
+| 2 | Remada cavalinho com apoio no peito | 3×6-8 | espessura · aperta escápulas 1s |
+| 3 | Puxada unilateral no cross (polia alta) | 3×10-12/lado | dorsal · direito primeiro |
+| 4 | Remada baixa com triângulo | 3×10-12 | espessura · 2s na contração |
+| 5 | Fly invertido (peck deck invertido) | 3×12-15 | deltoide posterior |
+| 6 | Drag curl na polia | 3×10-12 | bíceps · cotovelo para trás, barra raspando no corpo |
+| 7 | Rosca Scott, barra W | 2×8-10 | descida 3s |
+| 8 | Rosca martelo na polia baixa, unilateral, cruzando o corpo | 2×10-12/lado | braquial · direito primeiro |
 | 9 | Elevação lateral no cabo | 3×30-50 | carga baixa |
 
 ## TER — PEITO + TRÍCEPS
@@ -133,10 +135,10 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 **Cardio:** 4×/semana, 30 min, leve. Não aumentar.
 
 ## Volume semanal
-| Grupo | Antes (v2) | v3.2 |
+| Grupo | Antes (v2) | v3.3 |
 |---|---|---|
 | Peito | 20 | 21 |
-| Costas | 19 | 18 (+ rest-pause) |
+| Costas | 19 | 17 (+ 6 de deltoide posterior: fly invertido e crucifixo inverso) |
 | Deltoide lateral | 16 | 12 (9 em 30-50) |
 | Bíceps | 9 | 15 |
 | Tríceps | 10 | 16 |
@@ -144,7 +146,7 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | Panturrilha | 10 | 9 |
 | Total | ~124 | ~123 |
 
-## Técnicas avançadas (v3.1)
+## Técnicas avançadas (v3.1) — SUSPENSAS desde 24/11 até liberação médica
 - **Rest-pause:** carga de 8–10 reps; até 1 rep da falha, 15s, repete até falhar, 15s, mais uma vez.
 - **Drop set:** na falha, baixa 20–30% e continua até falhar (duplo = 2 quedas).
 - **Parciais alongadas:** na falha, 4–6 reps curtas na metade esticada.
