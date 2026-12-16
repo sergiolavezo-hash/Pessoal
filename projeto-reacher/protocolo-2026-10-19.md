@@ -26,6 +26,8 @@
 
 **16/12:** GH Frag (fragmento 176-191 do hormônio do crescimento) indicado pelo médico e encomendado pelo usuário (dose não informada). Evidência: o análogo AOD-9604 não superou o placebo na perda de peso em estudo clínico de fase IIb; sem aprovação para uso humano; pureza e dose de produto de pesquisa incertas. Não entra na conta da meta do carnaval.
 
+**16/12 (relato):** usuário passa para enantato 375 mg/sem (antes relatado 350) + Masteron 200 mg/sem em 2 aplicações (seg e qui), porque o Masteron vem em ampola de 1 ml. Pendente: confirmar dose e frequência com o médico; ampola aberta não deve ser guardada para outra aplicação; menos aplicações = picos maiores (relevante com hematócrito 58,1%).
+
 ### Alertas registrados
 
 0. **(16/11) Novos compostos antes de exame atualizado:** hematócrito 53% e subindo (set/26), HDL 32, TGP 41, estradiol 115 pg/mL, pressão nunca medida e valores de outubro não enviados. Estanozolol oral (17-alfa-alquilado) é o que mais derruba HDL e sobrecarrega o fígado; Masteron, Primobolan e estanozolol derivam de DHT (queda de cabelo já presente); mais andrógeno total sobe o hematócrito. Marcas sem registro na ANVISA: dose e pureza incertas. Peptídeos (KPV, AHK-Cu, ipamorelina) sem aprovação para uso humano e com pouca evidência em humanos. **Este acompanhamento não monta ciclo nem dose: levar a lista completa ao Dr. Nicola com exames novos antes de iniciar qualquer um.**
