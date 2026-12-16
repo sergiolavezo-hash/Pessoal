@@ -132,12 +132,14 @@ Luz de teto à noite, baixa e chapada: esconde definição, então a leitura é 
 Carnaval: 06–09/02/2027. **Data-alvo: sexta 05/02/2027**, com InBody na manhã de 04 ou 05/02, em jejum e no mesmo aparelho.
 Ponto de partida (InBody 15/12): 93,1 kg · 15,9% · gordura 14,8 kg · músculo esquelético 45,3 kg · cintura no umbigo 93 cm (05/12).
 
-| | Meta | Meta ousada |
-|---|---|---|
-| Peso (jejum) | 89 kg (faixa 88,5–89,5) | 88 kg |
-| Gordura | ≤ 11,5 kg · ~12,5–13% | ~10,5 kg · ~12% |
-| Músculo esquelético | ≥ 45 kg | ≥ 45 kg |
-| Cintura (umbigo) | 89–90 cm | 88 cm |
+| | Mínima (ritmo histórico) | Meta | Meta ousada |
+|---|---|---|---|
+| Peso (jejum) | ~90 kg | 89 kg (faixa 88,5–89,5) | 88 kg |
+| Gordura | ≤ 12,5 kg · ~14% | ≤ 11,5 kg · ~12,5–13% | ~10,5 kg · ~12% |
+| Músculo esquelético | ≥ 45 kg | ≥ 45 kg | ≥ 45 kg |
+| Cintura (umbigo) | ~90–91 cm | 89–90 cm | 88 cm |
+
+> 16/12: histórico 2021–2024 (`inbody-historico-2021-2024.md`) mostra perda máxima de ~0,3 kg de gordura/semana; a meta pede ~0,47. A mínima é o que o histórico garante; a meta depende do cardio de 40 min/dia e das festas sem escorregar (nas duas festas medidas a gordura subiu 1,2 e 2,4 kg). Depois do carnaval: 2 semanas de manutenção planejada (no histórico, gordura +2 kg em ~2 semanas após o pico de ago/22).
 
 Ritmo: ~0,6 kg/semana (−3,3 kg de gordura em 7 semanas).
 
