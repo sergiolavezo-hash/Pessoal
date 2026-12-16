@@ -26,7 +26,7 @@
 
 **16/12:** GH Frag (fragmento 176-191 do hormônio do crescimento) indicado pelo médico e encomendado pelo usuário (dose não informada). Evidência: o análogo AOD-9604 não superou o placebo na perda de peso em estudo clínico de fase IIb; sem aprovação para uso humano; pureza e dose de produto de pesquisa incertas. Não entra na conta da meta do carnaval.
 
-**16/12 (relato):** usuário passa para enantato 375 mg/sem (antes relatado 350) + Masteron 200 mg/sem em 2 aplicações (seg e qui), porque o Masteron vem em ampola de 1 ml. Pendente: confirmar dose e frequência com o médico; ampola aberta não deve ser guardada para outra aplicação; menos aplicações = picos maiores (relevante com hematócrito 58,1%).
+**16/12 (relato):** usuário define enantato 350 mg/sem (0,7 ml por aplicação) + Masteron 200 mg/sem (0,5 ml por aplicação) em 2 aplicações (seg e qui); metade da ampola guardada em seringa, porque o Masteron vem em ampola de 1 ml. Pendente: confirmar dose e frequência com o médico; ampola aberta não deve ser guardada para outra aplicação; menos aplicações = picos maiores (relevante com hematócrito 58,1%).
 
 ### Alertas registrados
 
