@@ -22,6 +22,8 @@
 
 **16/11 — compostos pedidos pelo usuário (relato, não prescritos aqui):** Primobolan 100 mg (Oxygen KW), 2× enantato de testosterona 250 mg (Alpha Pharma), Masteron enantato 200 mg (ZPHC), estanozolol oral 10 mg (Cooper Pharma). Ainda não iniciados até este registro. **Atualização 24/11:** estanozolol oral iniciado na semana de 16/11 e suspenso em 24/11 após hematócrito 58,1%.
 
+**Atualização 16/12 (consulta de 15/12 com Dr. Ahmad Jamal Saleh, CRM-SP 163123 — ver `consulta-2026-12-15.md`):** relato do usuário — Durateston e Deca saem; enantato 350 mg/sem + Masteron 200 mg/sem em 3 aplicações. Receita: mesterolona 50 mg/dia e tadalafila 5 mg/dia (manipulados), dutasterida + espironolactona seg/qua/sex, vitaminas (D3 600.000 UI + B12 injetáveis; sachê diário com D3 8.000 UI) e fitoterápicos. Hematócrito 58,1% e TGP 162 ainda sem exame de controle.
+
 ### Alertas registrados
 
 0. **(16/11) Novos compostos antes de exame atualizado:** hematócrito 53% e subindo (set/26), HDL 32, TGP 41, estradiol 115 pg/mL, pressão nunca medida e valores de outubro não enviados. Estanozolol oral (17-alfa-alquilado) é o que mais derruba HDL e sobrecarrega o fígado; Masteron, Primobolan e estanozolol derivam de DHT (queda de cabelo já presente); mais andrógeno total sobe o hematócrito. Marcas sem registro na ANVISA: dose e pureza incertas. Peptídeos (KPV, AHK-Cu, ipamorelina) sem aprovação para uso humano e com pouca evidência em humanos. **Este acompanhamento não monta ciclo nem dose: levar a lista completa ao Dr. Nicola com exames novos antes de iniciar qualquer um.**
@@ -132,7 +134,7 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | 8 | Elevação de pernas (suspenso ou no banco) | 3×10-15 |
 | 9 | Vácuo abdominal | 3×20-30s |
 
-**Cardio:** 4×/semana, 30 min, leve. Não aumentar.
+**Cardio:** ~~4×/semana, 30 min~~ → 40 min/dia, leve (orientação médica de 15/12).
 
 ## Volume semanal
 | Grupo | Antes (v2) | v3.3 |

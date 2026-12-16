@@ -18,6 +18,6 @@
 
 Patinho até ~3 jantares/semana (risco genético colorretal um pouco aumentado). Alho: 2 dentes/dia. Beterraba pode avermelhar urina/fezes (normal).
 
-**Suplementos:** creatina 3–5 g; vitamina D3 600–1000 UI; ômega-3 1 g EPA+DHA/dia (sem peixe); magnésio opcional. Não usar ashwagandha/rhodiola (TGP 162), ferro por conta própria, biotina antes de exame. Álcool zero até TGP normalizar.
+**Suplementos:** creatina 3–5 g; ~~vitamina D3 600–1000 UI~~ (suspensa em 16/12: já vem no sachê da receita de 15/12); ômega-3 1 g EPA+DHA/dia (sem peixe); magnésio opcional. Não usar ashwagandha/rhodiola (TGP 162), ferro por conta própria, biotina antes de exame. Álcool zero até TGP normalizar.
 
 **Compras do mês:** frango ~6 kg cru · patinho ~2 kg cru · atum 28 latas · ovos 5 dúzias · claras 4 L · skyr 28 potes · cottage 14 potes · whey ~1 kg · arroz 1 kg · feijão 2 kg · cuscuz 500 g · pão 2 pacotes · batata 1 kg · banana 4 · semente de abóbora 300 g · azeite 500 ml · beterraba 2,5 kg · alho 4–5 cabeças · melancia ~3 kg · melão ~3 kg · frutas vermelhas 2,8 kg · brócolis/aspargos 5,6 kg · espinafre ~5 kg.
