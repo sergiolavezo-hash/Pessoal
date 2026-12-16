@@ -24,6 +24,8 @@
 
 **Atualização 16/12 (consulta de 15/12 com Dr. Ahmad Jamal Saleh, CRM-SP 163123 — ver `consulta-2026-12-15.md`):** relato do usuário — Durateston e Deca saem; enantato 350 mg/sem + Masteron 200 mg/sem em 3 aplicações. Receita: mesterolona 50 mg/dia e tadalafila 5 mg/dia (manipulados), dutasterida + espironolactona seg/qua/sex, vitaminas (D3 600.000 UI + B12 injetáveis; sachê diário com D3 8.000 UI) e fitoterápicos. Hematócrito 58,1% e TGP 162 ainda sem exame de controle.
 
+**16/12:** GH Frag (fragmento 176-191 do hormônio do crescimento) indicado pelo médico e encomendado pelo usuário (dose não informada). Evidência: o análogo AOD-9604 não superou o placebo na perda de peso em estudo clínico de fase IIb; sem aprovação para uso humano; pureza e dose de produto de pesquisa incertas. Não entra na conta da meta do carnaval.
+
 ### Alertas registrados
 
 0. **(16/11) Novos compostos antes de exame atualizado:** hematócrito 53% e subindo (set/26), HDL 32, TGP 41, estradiol 115 pg/mL, pressão nunca medida e valores de outubro não enviados. Estanozolol oral (17-alfa-alquilado) é o que mais derruba HDL e sobrecarrega o fígado; Masteron, Primobolan e estanozolol derivam de DHT (queda de cabelo já presente); mais andrógeno total sobe o hematócrito. Marcas sem registro na ANVISA: dose e pureza incertas. Peptídeos (KPV, AHK-Cu, ipamorelina) sem aprovação para uso humano e com pouca evidência em humanos. **Este acompanhamento não monta ciclo nem dose: levar a lista completa ao Dr. Nicola com exames novos antes de iniciar qualquer um.**

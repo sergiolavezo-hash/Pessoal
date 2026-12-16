@@ -126,3 +126,37 @@ Luz de teto à noite, baixa e chapada: esconde definição, então a leitura é 
 - Ritmo ~0,2 kg/semana e cintura −1 cm em ~3 semanas: abaixo do esperado. Regra do platô acionada (cintura não caiu de forma clara até 30/11).
 - **Ajuste 05/12:** −~150 kcal só de carboidrato nos dias sem refeed (~1850 kcal; proteína mantida ~215 g): arroz do almoço 100 → 60 g; batata do jantar 120 → 60 g; banana do pré-treino sai. Quinta segue ~2400. Passos 10–12 mil.
 - Padronizar medidas: manhã, jejum, relaxado, fita na horizontal; tórax na linha dos mamilos após expiração normal; quadril no ponto mais largo dos glúteos, pés juntos; medir 2× e usar a média.
+
+## 🎭 META CARNAVAL 2027 (definida em 16/12/2026)
+
+Carnaval: 06–09/02/2027. **Data-alvo: sexta 05/02/2027**, com InBody na manhã de 04 ou 05/02, em jejum e no mesmo aparelho.
+Ponto de partida (InBody 15/12): 93,1 kg · 15,9% · gordura 14,8 kg · músculo esquelético 45,3 kg · cintura no umbigo 93 cm (05/12).
+
+| | Meta | Meta ousada |
+|---|---|---|
+| Peso (jejum) | 89 kg (faixa 88,5–89,5) | 88 kg |
+| Gordura | ≤ 11,5 kg · ~12,5–13% | ~10,5 kg · ~12% |
+| Músculo esquelético | ≥ 45 kg | ≥ 45 kg |
+| Cintura (umbigo) | 89–90 cm | 88 cm |
+
+Ritmo: ~0,6 kg/semana (−3,3 kg de gordura em 7 semanas).
+
+### Marcos (média da semana, jejum)
+| Semana até | Peso |
+|---|---|
+| 23/12 | 92,5 |
+| 30/12 (festas) | 92,0 |
+| 06/01 | 91,3 |
+| 13/01 (retorno médico + exames) | 90,7 |
+| 20/01 | 90,1 |
+| 27/01 | 89,5 |
+| 03/02 | 89,0 |
+
+### Regras
+- Dieta atual (~1850–1900 kcal, quinta ~2370) + cardio leve 40 min/dia + 10–12 mil passos.
+- 2 semanas seguidas abaixo de 0,4 kg/sem → −100 a 150 kcal de carboidrato (proteína intacta).
+- Acima de 1 kg/sem ou força caindo → +150 kcal de carboidrato.
+- Festas: só a ceia de 24/12 e a de 31/12 são livres, sem álcool (TGP). No dia seguinte, dieta normal, sem jejum compensatório.
+- Treino v3.3 mantido. Técnicas avançadas seguem suspensas até liberação com exame.
+- Semana do carnaval: **sem manipulação de água ou sal** (espironolactona + hematócrito: desidratar sobe o hematócrito). Usar a "semana da foto segura" acima.
+- GH Frag: não entra na conta da meta (ver protocolo).
