@@ -75,7 +75,7 @@
 | 1 | Levantamento terra convencional | aquec + 3×5-6 | costas + glúteo + lombar · coluna neutra · 2–3 reps sobrando · descanso 2–3 min |
 | 2 | Remada curvada com barra (mesma barra do terra) | 3×8-10 | espessura + parte alta · tronco ~45° · 2–3 reps sobrando · lombar cansada: pula para o cavalinho |
 | 3 | Barra fixa, pegada neutra + graviton | 3 séries de 8-10 no total | livre até sobrar 1–2 reps, completa no graviton |
-| 4 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
+| 4 | Remada cavalinho com apoio no peito, pegada fechada (neutra) | 3×6-8 | espessura + dorsal · cotovelos colados (a curvada já faz a pegada aberta) |
 | 5 | Pulldown braço estendido | 2×12-15 | finalizador da dorsal |
 | 6 | Posterior de ombro (fly invertido) | 3×12-15 | deltoide posterior |
 | 7 | Drag curl na polia | 3×10-12 | bíceps |
