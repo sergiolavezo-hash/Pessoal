@@ -39,8 +39,10 @@
 
 ---
 
-# 🏋️ TREINO v3.4
+# 🏋️ TREINO v3.5
 
+> 21/12 (v3.5): v3.4 ficou pesada. Segunda com no máximo 8 exercícios (5 costas, 1 posterior de ombro, 2 bíceps), a pedido do usuário. Terra e barra fixa no começo. Elevação lateral sai da segunda (deltoide lateral 2×/semana).
+>
 > 21/12 (v3.4): segunda com barra fixa neutra (no lugar da puxada na máquina), remada baixa com barra reta (no lugar do triângulo) e RDL. Pulldown de braço estendido fica só na ativação. Pedido do usuário.
 >
 > 19/10: costas passou para segunda (ênfase do usuário) e peito para terça. A elevação lateral 3×30-50 foi junto para a segunda, mantendo deltoide lateral em seg/qui/sex.
@@ -59,23 +61,21 @@
 | Qui | ⭐ Ombros + Braços (pump técnico) — refeed |
 | Sex | Peito + Costas (volume menor) + ombro + panturrilha |
 
-## SEG — COSTAS + BÍCEPS (v3.4 — 21/12)
-> Base v3.3 (reel de @omatheusritter + lista do usuário) com barra fixa neutra, remada baixa com barra e RDL a pedido do usuário. RDL com carga moderada e 2–3 reps sobrando (o stiff já doeu a lombar); se doer, volta o pull-through. Encolhimento só na sexta. Strap nos exercícios 2–5.
+## SEG — COSTAS + BÍCEPS (v3.5 — 21/12)
+> Ordem: terra primeiro (lombar descansada), barra fixa em seguida (exige o corpo mais fresco), depois as remadas com apoio (cavalinho poupa a lombar depois do terra), pulldown de isolamento no fim das costas. Strap no terra, cavalinho e remada baixa. Braquial fica com o martelo de quinta.
 
-**Ativação antes do exercício 1:** 2×15 pulldown braço estendido leve (1s embaixo) + 1×10 depressão de escápula pendurado na barra.
+**Aquecimento:** 1×10 pendurado na barra descendo os ombros + aproximação no terra (barra vazia ×10, ~50% ×6, ~75% ×3).
 
 | # | Exercício | Séries | Foco |
 |---|---|---|---|
-| 1 | Barra fixa, pegada neutra | aquec + 3×6-10 | largura · >10 reps: peso; <6: graviton |
-| 2 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
-| 3 | Remada baixa com barra reta, pegada pronada na largura dos ombros | 3×8-12 | espessura + parte alta · 1s na contração |
-| 4 | Remada unilateral serrote com halter, pegada neutra | 3×8-10/lado | dorsal · cotovelo ao quadril · direito primeiro |
-| 5 | RDL com barra | aquec + 3×8-10 | posterior + glúteo · coluna neutra · 2–3 reps sobrando |
+| 1 | Terra romeno (RDL) com barra | aquec + 3×6-8 | posterior + lombar + costas · descanso 2–3 min |
+| 2 | Barra fixa, pegada neutra + graviton | 3 séries de 8-10 no total | livre até sobrar 1–2 reps, completa no graviton |
+| 3 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
+| 4 | Remada baixa com barra reta, pegada pronada | 3×8-12 | espessura + parte alta |
+| 5 | Pulldown braço estendido | 2×12-15 | finalizador da dorsal |
 | 6 | Posterior de ombro (fly invertido) | 3×12-15 | deltoide posterior |
 | 7 | Drag curl na polia | 3×10-12 | bíceps |
-| 8 | Rosca Scott, barra W | 2×8-10 | descida 3s |
-| 9 | Rosca martelo na polia baixa, unilateral, cruzando o corpo | 2×10-12/lado | braquial · direito primeiro |
-| 10 | Elevação lateral no cabo | 3×30-50 | carga baixa |
+| 8 | Rosca Scott, barra W | 3×8-10 | descida 3s |
 
 ## TER — PEITO + TRÍCEPS
 | # | Exercício | Séries | Foco |
@@ -143,16 +143,16 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 **Cardio:** ~~4×/semana, 30 min~~ → 40 min/dia, leve (orientação médica de 15/12).
 
 ## Volume semanal
-| Grupo | Antes (v2) | v3.4 |
+| Grupo | Antes (v2) | v3.5 |
 |---|---|---|
 | Peito | 20 | 21 |
-| Costas | 19 | 17 (+ 6 de deltoide posterior: fly invertido e crucifixo inverso) |
-| Deltoide lateral | 16 | 12 (9 em 30-50) |
-| Bíceps | 9 | 15 |
+| Costas | 19 | 16 (+ 6 de deltoide posterior: fly invertido e crucifixo inverso) |
+| Deltoide lateral | 16 | 9 (6 em 30-50) |
+| Bíceps | 9 | 14 |
 | Tríceps | 10 | 16 |
 | Quadríceps / Posterior | 9 / 8 | 9 / 13 (RDL na segunda) |
 | Panturrilha | 10 | 9 |
-| Total | ~124 | ~126 |
+| Total | ~124 | ~120 |
 
 ## Técnicas avançadas (v3.1) — SUSPENSAS desde 24/11 até liberação médica
 - **Rest-pause:** carga de 8–10 reps; até 1 rep da falha, 15s, repete até falhar, 15s, mais uma vez.
