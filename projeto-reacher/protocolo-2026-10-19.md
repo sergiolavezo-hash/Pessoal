@@ -39,8 +39,10 @@
 
 ---
 
-# 🏋️ TREINO v3.5
+# 🏋️ TREINO v3.6
 
+> 21/12 (v3.6): terra convencional no lugar do RDL (usuário) e extensão lombar na sexta, longe do terra de segunda.
+>
 > 21/12 (v3.5): v3.4 ficou pesada. Segunda com no máximo 8 exercícios (5 costas, 1 posterior de ombro, 2 bíceps), a pedido do usuário. Terra e barra fixa no começo. Elevação lateral sai da segunda (deltoide lateral 2×/semana).
 >
 > 21/12 (v3.4): segunda com barra fixa neutra (no lugar da puxada na máquina), remada baixa com barra reta (no lugar do triângulo) e RDL. Pulldown de braço estendido fica só na ativação. Pedido do usuário.
@@ -64,11 +66,11 @@
 ## SEG — COSTAS + BÍCEPS (v3.5 — 21/12)
 > Ordem: terra primeiro (lombar descansada), barra fixa em seguida (exige o corpo mais fresco), depois as remadas com apoio (cavalinho poupa a lombar depois do terra), pulldown de isolamento no fim das costas. Strap no terra, cavalinho e remada baixa. Braquial fica com o martelo de quinta.
 
-**Aquecimento:** 1×10 pendurado na barra descendo os ombros + aproximação no terra (barra vazia ×10, ~50% ×6, ~75% ×3).
+**Aquecimento:** 1×10 pendurado na barra descendo os ombros + aproximação no terra (leve ×8, ~50% ×5, ~70% ×3, ~85% ×1).
 
 | # | Exercício | Séries | Foco |
 |---|---|---|---|
-| 1 | Terra romeno (RDL) com barra | aquec + 3×6-8 | posterior + lombar + costas · descanso 2–3 min |
+| 1 | Levantamento terra convencional | aquec + 3×5-6 | costas + glúteo + lombar · coluna neutra · 2–3 reps sobrando · descanso 2–3 min |
 | 2 | Barra fixa, pegada neutra + graviton | 3 séries de 8-10 no total | livre até sobrar 1–2 reps, completa no graviton |
 | 3 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
 | 4 | Remada baixa com barra reta, pegada pronada | 3×8-12 | espessura + parte alta |
@@ -137,8 +139,9 @@ Braços — bi-sets (sem pausa entre os dois; 60s após o par):
 | 5 | Encolhimento Hammer | 3×12-15, 2s no topo |
 | 6 | Elevação lateral no cabo | 3×30-50 |
 | 7 | Panturrilha em pé | 3×30-50 |
-| 8 | Elevação de pernas (suspenso ou no banco) | 3×10-15 |
-| 9 | Vácuo abdominal | 3×20-30s |
+| 8 | Extensão lombar no banco romano (45°) | 3×12-15, 2s em cima, sem hiperestender |
+| 9 | Elevação de pernas (suspenso ou no banco) | 3×10-15 |
+| 10 | Vácuo abdominal | 3×20-30s |
 
 **Cardio:** ~~4×/semana, 30 min~~ → 40 min/dia, leve (orientação médica de 15/12).
 
