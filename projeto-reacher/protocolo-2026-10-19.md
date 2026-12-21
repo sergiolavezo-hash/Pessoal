@@ -39,8 +39,10 @@
 
 ---
 
-# 🏋️ TREINO v3.6
+# 🏋️ TREINO v3.7
 
+> 21/12 (v3.7): a "remada baixa com barra" é a remada curvada com barra livre; vem logo depois do terra, aproveitando a barra montada. Barra fixa passa para o 3º.
+>
 > 21/12 (v3.6): terra convencional no lugar do RDL (usuário) e extensão lombar na sexta, longe do terra de segunda.
 >
 > 21/12 (v3.5): v3.4 ficou pesada. Segunda com no máximo 8 exercícios (5 costas, 1 posterior de ombro, 2 bíceps), a pedido do usuário. Terra e barra fixa no começo. Elevação lateral sai da segunda (deltoide lateral 2×/semana).
@@ -64,16 +66,16 @@
 | Sex | Peito + Costas (volume menor) + ombro + panturrilha |
 
 ## SEG — COSTAS + BÍCEPS (v3.5 — 21/12)
-> Ordem: terra primeiro (lombar descansada), barra fixa em seguida (exige o corpo mais fresco), depois as remadas com apoio (cavalinho poupa a lombar depois do terra), pulldown de isolamento no fim das costas. Strap no terra, cavalinho e remada baixa. Braquial fica com o martelo de quinta.
+> Ordem: terra primeiro (lombar descansada), barra fixa em seguida (exige o corpo mais fresco), depois as remadas com apoio (cavalinho poupa a lombar depois do terra), pulldown de isolamento no fim das costas. Strap no terra, remada curvada e cavalinho. Braquial fica com o martelo de quinta.
 
 **Aquecimento:** 1×10 pendurado na barra descendo os ombros + aproximação no terra (leve ×8, ~50% ×5, ~70% ×3, ~85% ×1).
 
 | # | Exercício | Séries | Foco |
 |---|---|---|---|
 | 1 | Levantamento terra convencional | aquec + 3×5-6 | costas + glúteo + lombar · coluna neutra · 2–3 reps sobrando · descanso 2–3 min |
-| 2 | Barra fixa, pegada neutra + graviton | 3 séries de 8-10 no total | livre até sobrar 1–2 reps, completa no graviton |
-| 3 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
-| 4 | Remada baixa com barra reta, pegada pronada | 3×8-12 | espessura + parte alta |
+| 2 | Remada curvada com barra (mesma barra do terra) | 3×8-10 | espessura + parte alta · tronco ~45° · 2–3 reps sobrando · lombar cansada: pula para o cavalinho |
+| 3 | Barra fixa, pegada neutra + graviton | 3 séries de 8-10 no total | livre até sobrar 1–2 reps, completa no graviton |
+| 4 | Remada cavalinho com apoio no peito | 3×6-8 | espessura |
 | 5 | Pulldown braço estendido | 2×12-15 | finalizador da dorsal |
 | 6 | Posterior de ombro (fly invertido) | 3×12-15 | deltoide posterior |
 | 7 | Drag curl na polia | 3×10-12 | bíceps |
