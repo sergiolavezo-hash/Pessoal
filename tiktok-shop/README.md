@@ -15,6 +15,9 @@ Central de operação para maximizar comissões como afiliado do TikTok Shop.
 | `templates/tracking-metricas.md` | Tracking semanal de comissão |
 | `pesquisa/` | Pesquisas de tendências datadas |
 | `produtos/` | Análises de produtos individuais (uma por arquivo) |
+| `lives/` | Playbook, roteiros e diagnósticos de live (inclui a operação da Isa) |
+| `lancamento-nicho/` | Pacote de lançamento do nicho de moda masculina |
+| `ecommerce/` | Projeto de operação de produto próprio: custos de canal, tributação, sourcing, motor financeiro |
 
 ## Fluxo de trabalho
 
