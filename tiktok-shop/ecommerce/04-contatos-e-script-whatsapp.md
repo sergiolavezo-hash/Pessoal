@@ -4,6 +4,102 @@
 
 ---
 
+# PARTE 0 — Os contatos
+
+## 🥇 Roupas para Atacado — *melhor preço verificado (R$ 21,36 → MC 42,7%)*
+
+| | |
+|---|---|
+| **WhatsApp** | **(81) 98655-6072** → [wa.me/5581986556072](https://wa.me/5581986556072) |
+| E-mail | sac@roupasparaatacado.com.br |
+| Instagram | [@roupasparaatacadooficial](https://instagram.com/roupasparaatacadooficial/) |
+| Localização | **Santa Cruz do Capibaribe – PE** (sem endereço completo no site) |
+| Horário | Seg–Sex 8h–17h · Sáb 9h–12h |
+| CNPJ | 39.426.709/0001-99 — **dígito verificador válido** ✅ |
+| Pedido mínimo | R$ 150 (pode sortir) · Pix 5% OFF |
+
+## 🥈 Atacadão da Roupa — *R$ 24,60 → MC 38,1%*
+
+| | |
+|---|---|
+| **WhatsApp** | **(81) 98962-6332** → [wa.me/5581989626332](https://wa.me/5581989626332) |
+| Telefone | (81) 98188-8363 |
+| Endereço | R. Maria Francisca — **Santa Cruz do Capibaribe – PE** · CEP 55195-614 |
+| Instagram | [@atacadaodaroupaoficial](https://instagram.com/atacadaodaroupaoficial) |
+| Inscrição Estadual | 0917651-96 |
+| Horário | ⚠️ a própria página se contradiz: "Seg a Sex das 8 às 17h" **e** "das 9h às 18h" |
+| CNPJ | 32.426.709/0001-99 — 🚩 **DÍGITO VERIFICADOR INVÁLIDO** (ver alerta abaixo) |
+| Pedido mínimo | R$ 200 · mínimo 3 unidades por modelo |
+| E-mail | não publicado (só formulário) |
+
+## 🥉 Vest Bellas — *nível premium (R$ 61,75 → vender a R$ 149,90)*
+
+| | |
+|---|---|
+| **WhatsApp** | **(11) 97134-8249** → [wa.me/5511971348249](https://wa.me/5511971348249) |
+| Telefone | (11) 3227-0057 |
+| E-mail | atendimento@vestbellas.com.br |
+| Endereço | Rua Pedro Cacuna, 343 — **São Paulo / SP** |
+| Instagram | [@vest_bellas_atacado](https://instagram.com/vest_bellas_atacado) |
+| Horário | Seg–Sex 8h–16h |
+| CNPJ | não publicado no site. No Reclame Aqui aparecem **dois**, ambos com DV válido: 28.108.592/0001-89 e 28.012.259/0001-71 |
+| Pedido mínimo | R$ 300 (sem frete) |
+
+## 4️⃣ Miss Moda — *premium, linho e laise*
+
+| | |
+|---|---|
+| **WhatsApp** | **(11) 92594-3248** → [wa.me/5511925943248](https://wa.me/5511925943248) |
+| E-mail | contato@missmoda.com.br |
+| Endereço | R. Visconde de Parnaíba, 3152 — **Brás** (sem cidade/CEP na página) |
+| CNPJ | não publicado |
+| Pedido mínimo | ⚠️ contradição: R$ 150 no carrinho, R$ 400 na descrição |
+| Observação | **Todos os vestidos estavam esgotados** na consulta |
+
+## 5️⃣ Lilian Store Atacado
+
+| | |
+|---|---|
+| WhatsApp | ⚠️ **dois números diferentes no mesmo site**: [wa.me/5511992454014](https://wa.me/5511992454014) (ícone da home) e **(11) 99209-0120** → [wa.me/5511992090120](https://wa.me/5511992090120) (página Fale Conosco) |
+| E-mail | contato@lilianstoreatacado.com.br |
+| Instagram | [@lilianstoree](https://instagram.com/lilianstoree) |
+| Horário | Seg–Qui 6h–15h · Sex 6h–14h · Sáb 7h–11h *(horário típico de atacado de madrugada)* |
+| Endereço / CNPJ | nenhum dos dois publicado |
+| Pedido mínimo | R$ 500, sem mínimo de peças |
+
+## 🏢 Mega Polo Moda (Brás, presencial)
+
+R. Barão de Ladário, 670 · **(11) 2886-6000** · abriga 20+ marcas do Moda Center de Santa Cruz desde abr/2026.
+
+---
+
+# 🚩 PARTE 0B — O alerta que apareceu ao conferir os CNPJs
+
+Os dois fornecedores mais baratos ficam **ambos em Santa Cruz do Capibaribe (PE)** — o maior polo de confecção do Brasil. Isso **explica o preço baixo**: é compra direto no polo, sem o intermediário do Brás. Até aí, ótima notícia.
+
+Mas os dois CNPJs chamam atenção:
+
+```
+Roupas para Atacado   39.426.709/0001-99   ✅ válido
+Atacadão da Roupa     32.426.709/0001-99   🚩 INVÁLIDO
+                      ↑↑
+       só os dois primeiros dígitos diferem
+```
+
+**Os 12 dígitos finais são idênticos.** E rodei o cálculo do dígito verificador: **o CNPJ exibido pelo Atacadão da Roupa é matematicamente inválido** — para o prefixo 32.426.709/0001 o DV correto seria **40**, não 99.
+
+Três explicações possíveis, em ordem de probabilidade:
+
+1. **Erro de digitação na página** (39 virou 32) — é a hipótese mais provável, e seria inofensivo.
+2. **Mesma empresa com duas lojas** — comum no polo; um dos sites publicou o número errado.
+3. **Número copiado/inventado** — a hipótese que exige cuidado.
+
+> **O que fazer:** na primeira mensagem ao Atacadão da Roupa, **peça o CNPJ por escrito** e confira na Receita Federal antes de pagar qualquer valor. Se o CNPJ informado no WhatsApp bater com o do site e continuar inválido, não compre.
+
+Isso **não é acusação** — é um dado aritmético verificável que você precisa conferir. Pode muito bem ser um "3" digitado no lugar de um "9" por um estagiário. Mas não se descobre isso depois de pagar.
+
+---
+
 # PARTE 1 — O roteiro de mensagens
 
 A primeira conversa não é para comprar. É para **descobrir com quem você está falando** e estabelecer que você é comprador de CNPJ, não sacoleira — isso muda o preço que te oferecem.
