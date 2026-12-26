@@ -92,7 +92,7 @@ Usando o vestido da live de 14/09 como referência (produto real, demanda real c
 
 **Leitura:** nessa faixa de preço, TikTok Shop e Mercado Livre custam parecido (~21%) e a Shopee é a mais cara (~26%), porque a alíquota de 20% da faixa até R$ 79,99 pesa muito. A conta vira do avesso acima de R$ 79,99, onde a Shopee cai para 14% e o Mercado Livre não cai.
 
-> **Faixa crítica de precificação:** o degrau da Shopee em R$ 79,99 e o do TikTok em R$ 50,00 significam que **precificar um centavo acima ou abaixo da faixa muda a margem em pontos inteiros.** Nunca precifique em R$ 50,00 ou R$ 80,00 sem calcular os dois lados do degrau.
+> **Faixa crítica de precificação:** nunca precifique em cima de um degrau de faixa sem calcular os dois lados. Fiz essa conta no arquivo `02`: **o degrau de R$ 50 do TikTok é neutro** (24,00% dos dois lados, tabela calibrada), mas **o de R$ 79,99 da Shopee cria uma zona morta de R$ 80,00 a R$ 87,78** na qual você recebe líquido menos do que receberia vendendo a R$ 79,99.
 
 ---
 
