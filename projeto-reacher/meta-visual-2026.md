@@ -162,3 +162,10 @@ Ritmo: ~0,6 kg/semana (−3,3 kg de gordura em 7 semanas).
 - Treino v3.3 mantido. Técnicas avançadas seguem suspensas até liberação com exame.
 - Semana do carnaval: **sem manipulação de água ou sal** (espironolactona + hematócrito: desidratar sobe o hematócrito). Usar a "semana da foto segura" acima.
 - GH Frag: não entra na conta da meta (ver protocolo).
+
+## ⭐ Shape dos sonhos (referência enviada em 27/12/2026)
+Foto de outra pessoa (story), ao ar livre, depois de corrida. Não guardada no repositório.
+- Estimativa visual: ~6–8% de gordura. Abdômen completo, oblíquos, quadríceps e panturrilha com separação, vascularização alta.
+- Para o usuário (massa livre de gordura ~78 kg): ~6–7 kg de gordura → **~84–86 kg**, ou seja, a meta de médio prazo (8–10%) levada um pouco além.
+- Caminho: carnaval (~89 kg, 12–13%) é a metade; depois, mais ~4–5 kg de gordura a ~0,3–0,5 kg/semana → **abril a junho/2027**.
+- Fotos assim têm sol de cima, pump e suor pós-treino: o visual "de foto" é o pico, não o dia a dia.
