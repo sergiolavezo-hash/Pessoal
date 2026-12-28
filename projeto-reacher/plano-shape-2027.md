@@ -71,4 +71,5 @@ Igual à fase 2, com 1 semana. Fazer a semana de deload do treino aqui.
 ## Saúde (decisão do médico)
 - Exames: retorno de janeiro, ~março e ~maio (hemograma, ferritina, potássio, creatinina/cistatina C, lipídios, hormônios, TGP).
 - Hematócrito ≥ 54% e estradiol alto já estão em 23/12: levar ao médico; não esperar a dieta resolver.
+- T3 reverso 30 (alto) em 23/12, com tireoide normal: sinal de adaptação ao déficit. Repetir junto com T3 livre no exame de março, após a manutenção.
 - Déficit longo + gordura baixa pioram sono, libido e humor; pausas das fases 2 e 4 existem por isso.
